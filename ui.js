@@ -49,7 +49,7 @@ function zoomOut() {
   t.addEventListener('click', e => sfy(e.clientY));
 })();
 document.addEventListener('wheel', e => { if (e.deltaY < 0) zoomIn(); else zoomOut(); e.preventDefault(); }, { passive: false });
-updateZoomUI();
+if (typeof G !== "undefined") updateZoomUI();
 
 // ── COUNTRY SELECTOR ──
 function toggleCountrySelector() {
